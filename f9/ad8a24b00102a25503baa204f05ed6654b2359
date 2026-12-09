@@ -1,0 +1,23 @@
+client-spark/common/src/test/java/org/apache/spark/shuffle/celeborn/SortBasedPusherSuiteJ.java
+  s_bc1252881c0796::t_76a0593a71f68b 20,22,27,29-30,37,45-46,50,177,197,233,254-255,272-273
+  s_bc1252881c0796::t_556df398beb728 176
+  s_bc1252881c0796::t_e0d43e1d4a5e20 178-196,198-232,234-253,256-271,274-276
+client-spark/common/src/main/java/org/apache/spark/shuffle/celeborn/SortBasedPusher.java
+  s_bc1252881c0796::t_00f64cb1a96ff5 409-424,433,436-447
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f9ad8a24b00102a25503baa204f05ed6654b2359",
+  "prompts": {},
+  "sessions": {
+    "s_bc1252881c0796": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a241a3-0c30-7a33-94e6-99a6bf30b30b",
+        "model": "GPT-6-Astra-joybuilder"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
