@@ -1,0 +1,187 @@
+assets/grafana/celeborn-dashboard.json
+  s_16e3ca840fbfa0::t_7311e576469e47 14494-14586,18638-19477
+cli/src/main/scala/org/apache/celeborn/cli/config/CliConfigManager.scala
+  s_16e3ca840fbfa0::t_d0a231e81e483a 43,59
+cli/src/test/scala/org/apache/celeborn/cli/CelebornCliExitCodeSuite.scala
+  s_16e3ca840fbfa0::t_ad797693a24b12 161-182
+client-flink/common/src/main/java/org/apache/celeborn/plugin/flink/network/MessageDecoderExt.java
+  s_16e3ca840fbfa0::t_34623e7ee7118e 55,87,100-109
+client-flink/common/src/main/java/org/apache/celeborn/plugin/flink/network/TransportFrameDecoderWithBufferSupplier.java
+  s_16e3ca840fbfa0::t_b01964a32067b7 25,77-81,96-98
+client-flink/common/src/test/java/org/apache/celeborn/plugin/flink/network/MessageDecoderExtSuiteJ.java
+  s_16e3ca840fbfa0::t_4571a3d0cf0487 1-73
+client-flink/common/src/test/java/org/apache/celeborn/plugin/flink/network/TransportFrameHeaderSuiteJ.java
+  s_16e3ca840fbfa0::t_3f5d7b72d2e36b 1-88
+client/src/main/scala/org/apache/celeborn/client/ApplicationHeartbeater.scala
+  s_16e3ca840fbfa0::t_5ea58c84e6a022 21,52,70-72,90,135-168,201-224,240-249
+client/src/main/scala/org/apache/celeborn/client/CelebornClientSource.scala
+  s_16e3ca840fbfa0::t_9379936b26aeb4 28-29,32-40,48-50,61-68
+client/src/main/scala/org/apache/celeborn/client/ChangePartitionManager.scala
+  s_16e3ca840fbfa0::t_0d8549b73e0877 323-327
+client/src/main/scala/org/apache/celeborn/client/LifecycleManager.scala
+  s_16e3ca840fbfa0::t_71e53279a88ccf 92-93,281-285,956,1287,1289,1324,1789,2063-2070,2072
+client/src/main/scala/org/apache/celeborn/client/commit/MapPartitionCommitHandler.scala
+  s_16e3ca840fbfa0::t_609758890cc421 30,172-174
+client/src/main/scala/org/apache/celeborn/client/commit/ReducePartitionCommitHandler.scala
+  s_16e3ca840fbfa0::t_bfa6dd12f2c2b3 33,227-229
+client/src/test/scala/org/apache/celeborn/client/ApplicationHeartbeaterSuite.scala
+  s_16e3ca840fbfa0::t_58f3d07f6dce06 1-177
+client/src/test/scala/org/apache/celeborn/client/CelebornClientSourceSuite.scala
+  s_16e3ca840fbfa0::t_7235fb63f8f27a 42-56
+client/src/test/scala/org/apache/celeborn/client/ChangePartitionManagerSuite.scala
+  s_16e3ca840fbfa0::t_f0003efb4a43e1 24-25,32-33,35,81-218
+client/src/test/scala/org/apache/celeborn/client/LifecycleManagerApplicationIdSuite.scala
+  s_16e3ca840fbfa0::t_3501bbd93a298f 1-32
+client/src/test/scala/org/apache/celeborn/client/LifecycleManagerIntegrityFailureSuite.scala
+  s_16e3ca840fbfa0::t_1db66c6ab58ef0 60
+common/src/main/java/org/apache/celeborn/common/network/protocol/Encoders.java
+  s_16e3ca840fbfa0::t_558e6e8c61b1a7 27-41,55,73,100-101
+common/src/main/java/org/apache/celeborn/common/network/protocol/OpenStream.java
+  s_16e3ca840fbfa0::t_01b3b7e96611e6 73-74
+common/src/main/java/org/apache/celeborn/common/network/protocol/OpenStreamWithCredit.java
+  s_16e3ca840fbfa0::t_2c8ffc98b04bd1 76-77
+common/src/main/java/org/apache/celeborn/common/network/protocol/TransportMessage.java
+  s_16e3ca840fbfa0::t_bdc25472e42dfd 153-155,157-162,165-167,172-178
+common/src/main/java/org/apache/celeborn/common/network/protocol/TransportableError.java
+  s_16e3ca840fbfa0::t_8f25e7f4e63588 61
+common/src/main/java/org/apache/celeborn/common/network/sasl/registration/RegistrationRpcHandler.java
+  s_16e3ca840fbfa0::t_aa35fead9b83d9 51,240
+common/src/main/java/org/apache/celeborn/common/network/util/FrameDecoder.java
+  s_16e3ca840fbfa0::t_07dc0b7717e821 20-21,26-35
+common/src/main/java/org/apache/celeborn/common/network/util/TransportFrameDecoder.java
+  s_16e3ca840fbfa0::t_faa0022d9a74dc 70-82,104-112,114,117-121,124
+common/src/main/proto/TransportMessages.proto
+  s_16e3ca840fbfa0::t_e12cb4693d2266 539,544,1095
+common/src/main/scala/org/apache/celeborn/common/CelebornConf.scala
+  s_16e3ca840fbfa0::t_708c50f55764ae 949,6274-6282
+common/src/main/scala/org/apache/celeborn/common/metrics/ClientMetric.scala
+  s_16e3ca840fbfa0::t_764f0b393ddb37 23
+common/src/main/scala/org/apache/celeborn/common/metrics/source/AbstractSource.scala
+  s_16e3ca840fbfa0::t_7197da3d94fd45 71-94,153-155,319-352,354-355,423-465,860-861,915
+common/src/main/scala/org/apache/celeborn/common/protocol/message/ControlMessages.scala
+  s_16e3ca840fbfa0::t_1dc2eb4d6a9db1 403-404,897-898,914,919,1422-1423,1429-1430
+common/src/main/scala/org/apache/celeborn/common/rpc/RpcEndpoint.scala
+  s_16e3ca840fbfa0::t_776597a2eeaad8 23,148
+common/src/main/scala/org/apache/celeborn/common/util/Utils.scala
+  s_16e3ca840fbfa0::t_1efdde88c3cc33 696-712,725-731
+common/src/test/java/org/apache/celeborn/common/network/protocol/DecoderBoundsSuiteJ.java
+  s_16e3ca840fbfa0::t_0a622b1b5f7de0 1-240
+common/src/test/java/org/apache/celeborn/common/network/sasl/RegistrationSuiteJ.java
+  s_16e3ca840fbfa0::t_52ba460fb20cbb 97-117
+common/src/test/scala/org/apache/celeborn/common/util/UtilsSuite.scala
+  s_16e3ca840fbfa0::t_be8ecad77cbe18 37,43-99,405
+dev/lint_grafana.py
+  s_16e3ca840fbfa0::t_6e7174995c394d 27-28
+docs/configuration/client.md
+  s_16e3ca840fbfa0::t_0efa7eb1fa641a 55
+docs/configuration/metrics.md
+  s_16e3ca840fbfa0::t_94a3ebf1a52b5d 24
+docs/developers/integrate.md
+  s_16e3ca840fbfa0::t_77dfb78f78f23d 55-60
+docs/migration.md
+  s_16e3ca840fbfa0::t_9e48f1488cc769 26-39
+docs/monitoring.md
+  s_16e3ca840fbfa0::t_4d30e4d189fec1 186-189,191-202,296
+master/src/main/java/org/apache/celeborn/service/deploy/master/clustermeta/AbstractMetaManager.java
+  s_16e3ca840fbfa0::t_8f6ced00d03e57 189,200-201
+master/src/main/java/org/apache/celeborn/service/deploy/master/clustermeta/IMetadataHandler.java
+  s_16e3ca840fbfa0::t_d835332a27f195 54,58-85
+master/src/main/java/org/apache/celeborn/service/deploy/master/clustermeta/SingleMasterMetaManager.java
+  s_16e3ca840fbfa0::t_be09603ad78e40 106,119
+master/src/main/java/org/apache/celeborn/service/deploy/master/clustermeta/ha/HAMasterMetaManager.java
+  s_16e3ca840fbfa0::t_b3cc42c05588ed 190,193-252,265-271,273,278-282
+master/src/main/java/org/apache/celeborn/service/deploy/master/clustermeta/ha/HeartbeatAggregator.java
+  s_16e3ca840fbfa0::t_f3b9b729f36ed5 107-108,124-135
+master/src/main/java/org/apache/celeborn/service/deploy/master/clustermeta/ha/MetaHandler.java
+  s_16e3ca840fbfa0::t_e301b4f60c3fbd 366
+master/src/main/proto/Resource.proto
+  s_16e3ca840fbfa0::t_c54fe38b55954f 137
+master/src/main/scala/org/apache/celeborn/service/deploy/master/ApplicationMetricsSource.scala
+  s_16e3ca840fbfa0::t_2be16e2a6ab8df 62,75-76,95-97,114,127-128
+master/src/main/scala/org/apache/celeborn/service/deploy/master/Master.scala
+  s_16e3ca840fbfa0::t_1a452999229d21 547-548,566-567,729-730,829-833,1290-1298,1305,1316-1318,1386-1388,1391,1395,1398,1401,1405-1420,1430
+master/src/test/java/org/apache/celeborn/service/deploy/master/clustermeta/DefaultMetaSystemSuiteJ.java
+  s_16e3ca840fbfa0::t_a83b5e8a394eb1 671,687,1203,1217,1235,1248,1266,1279,1375,1392,1442,1465-1468
+master/src/test/java/org/apache/celeborn/service/deploy/master/clustermeta/ha/HeartbeatAggregatorSuiteJ.java
+  s_16e3ca840fbfa0::t_5f140a580bd425 24,31-33,36,39,44,53-54,159,223,236,249-402,419
+master/src/test/java/org/apache/celeborn/service/deploy/master/clustermeta/ha/MasterStateMachineSuiteJ.java
+  s_16e3ca840fbfa0::t_2975807197080e 146
+master/src/test/java/org/apache/celeborn/service/deploy/master/clustermeta/ha/RatisMasterStatusSystemSuiteJ.java
+  s_16e3ca840fbfa0::t_d5a262698dfabd 1041,1177-1180,1432,1451,2147,2161,2179,2192,2210,2223,2631,2648
+master/src/test/scala/org/apache/celeborn/service/deploy/master/ApplicationMetricsSourceSuite.scala
+  s_16e3ca840fbfa0::t_e6e6c796c8fcdd 20-21,48-63,69,87-91,120-148,339-531
+master/src/test/scala/org/apache/celeborn/service/deploy/master/MasterSuite.scala
+  s_16e3ca840fbfa0::t_cca6e572c5bc55 22,26,28,44,51-126
+service/src/main/scala/org/apache/celeborn/server/common/http/authentication/AuthenticationFilter.scala
+  s_16e3ca840fbfa0::t_2ef80bbf9f11f5 187-192
+service/src/test/scala/org/apache/celeborn/server/common/http/ApiBaseResourceAuthenticationSuite.scala
+  s_16e3ca840fbfa0::t_2998142cf9e1b4 37,180-203
+service/src/test/scala/org/apache/celeborn/server/common/http/authentication/AuthenticationFilterSuite.scala
+  s_16e3ca840fbfa0::t_fabcf2b2a9a51c 1-172
+worker/src/main/java/org/apache/celeborn/service/deploy/worker/WorkingPartition.java
+  s_16e3ca840fbfa0::t_aa82ea4736caa6 21,31-48
+worker/src/main/java/org/apache/celeborn/service/deploy/worker/congestcontrol/CongestionController.java
+  s_16e3ca840fbfa0::t_e1cf000d7ab8d3 119-121
+worker/src/main/java/org/apache/celeborn/service/deploy/worker/memory/MemoryManager.java
+  s_16e3ca840fbfa0::t_23c301337fff48 27-30,34,43-44,48,106-107,272-273,276-279,281-289,315-468
+worker/src/main/java/org/apache/celeborn/service/deploy/worker/storage/PartitionDataWriter.java
+  s_16e3ca840fbfa0::t_aee257d60cb09b 35,217-229,238-244,249-251,347-349,361-384
+worker/src/main/java/org/apache/celeborn/service/deploy/worker/storage/PartitionFilesSorter.java
+  s_16e3ca840fbfa0::t_3631df684b3539 442-450
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Controller.scala
+  s_16e3ca840fbfa0::t_656d1a73811713 27,29,69,79-83,97,129-155,185-263,279-280,302-304,309,317-318,326-328,333,341-342,346,352-361,385,400,403,405-410,415-416,421-477,489,491-502,510-518,730-739,876-880,896-900
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/FetchHandler.scala
+  s_16e3ca840fbfa0::t_11f503e8c0c9c5 127,212-242
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/PushDataHandler.scala
+  s_16e3ca840fbfa0::t_3d4dd79fe086fe 1176
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Worker.scala
+  s_16e3ca840fbfa0::t_87a451d8928e59 391-393,599-607,719
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/WorkerSource.scala
+  s_16e3ca840fbfa0::t_55849fa6bd2404 290
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/storage/ApplicationDirectoryCleanup.scala
+  s_16e3ca840fbfa0::t_f736c7bfde04dd 1-123
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/storage/DeviceMonitor.scala
+  s_16e3ca840fbfa0::t_fa3851d13af33b 42,203-207
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/storage/StorageManager.scala
+  s_16e3ca840fbfa0::t_a66354ab656d5f 31,54,69-74,127-138,374-382,589-655,747-756,815-818,820,896-897,901-905,908-935,939-966,1301,1352-1353,1356,1379,1392,1408,1411,1413-1427,1429-1460,1462,1503,1505-1525
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/storage/StoragePolicy.scala
+  s_16e3ca840fbfa0::t_438490ae108158 22-24,31,42-51,57-65,69,71-73,117-130,182-223,226,233-247,287,290-296
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/storage/TierWriter.scala
+  s_16e3ca840fbfa0::t_ecd1b8c9dad927 20,80,237-242,253-272,276-292,294-295,297-298,300,302-310,313,322-323,327-331,355-383,437-449,463-475,551,554,568-571,573,589-590,630-639,644-647,657,712-748,802,804-805,807,817,827-830,846-847,926-938,943-946,956,965-971,974-975,979-1034
+worker/src/test/java/org/apache/celeborn/service/deploy/worker/FetchHandlerSuiteJ.java
+  s_16e3ca840fbfa0::t_3047c3dc5e07ed 57,63,203-247
+worker/src/test/java/org/apache/celeborn/service/deploy/worker/congestcontrol/TestCongestionController.java
+  s_16e3ca840fbfa0::t_e114faa9d7491d 21,23,156-203
+worker/src/test/java/org/apache/celeborn/service/deploy/worker/storage/local/DiskPartitionFilesSorterSuiteJ.java
+  s_16e3ca840fbfa0::t_a69d61a5448837 27,32,50-53,191,211-213,216-240
+worker/src/test/scala/org/apache/celeborn/service/deploy/memory/MemoryManagerSuite.scala
+  s_16e3ca840fbfa0::t_d3d8c7a79289bf 20-21,26-27,34-36,40,463-619
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/PushDataHandlerSuite.scala
+  s_16e3ca840fbfa0::t_e8e9538350ec92 22,32,35-38,56-69,85-86,130,400-467
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/WorkerSuite.scala
+  s_16e3ca840fbfa0::t_ecef59be9f5fbf 39,41,46,48,52,74-137,538,595
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/storage/DeviceMonitorSuite.scala
+  s_16e3ca840fbfa0::t_568ed0ae362218 359-360
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/storage/StorageManagerSuite.scala
+  s_16e3ca840fbfa0::t_a0fe2e37d71842 21-25,28-29,31,34,38-39,43,45-53,85-123,432-1021,1026-1029,1034,1036-1038,1050-1060
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/storage/TierWriterSuite.scala
+  s_16e3ca840fbfa0::t_81e972b0ec62be 20,23,27,34,36,42,44,48,286,353-503,524-721,1006-1014,1019,1029-1039,1112-1122,1152-1282
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/storage/storagePolicy/StoragePolicyMemoryFallbackSuite.scala
+  s_16e3ca840fbfa0::t_3f71bc39ed272f 49-50,53-55,79-82,304-334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "407fed8f96aa6677cf347265f8b191d503c6ef87",
+  "prompts": {},
+  "sessions": {
+    "s_16e3ca840fbfa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b26-017e-7af3-b690-a19817523433",
+        "model": "GPT-6-Astra-joybuilder"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
