@@ -1,0 +1,25 @@
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/CommitInfo.scala
+  s_16e3ca840fbfa0::t_e4fc34fb500933 20-21,48-55,65-68,92-96,99-100,103-109
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Controller.scala
+  s_16e3ca840fbfa0::t_e4fc34fb500933 38,524
+  s_16e3ca840fbfa0::t_dfc2d4b5b7b709 556-557,562-564,676,697,704,735-736
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/WorkerSuite.scala
+  s_16e3ca840fbfa0::t_e4fc34fb500933 604,606-608,610,612,623-625,641-642,670,693-698,711-712
+  s_16e3ca840fbfa0::t_27824c9bbd4cfa 300,317,603,713-715,720-721
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dc1a50292ddd485e1d9ce4f9395f48e5d137dbf6",
+  "prompts": {},
+  "sessions": {
+    "s_16e3ca840fbfa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b26-017e-7af3-b690-a19817523433",
+        "model": "GPT-6-Astra-joybuilder"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
