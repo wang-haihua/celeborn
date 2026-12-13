@@ -1,0 +1,23 @@
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Controller.scala
+  s_16e3ca840fbfa0::t_e4fc34fb500933 521-543,550-551,554-560,600-603,716,802-804
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/WorkerSuite.scala
+  s_16e3ca840fbfa0::t_e4fc34fb500933 20,24,597-605,636-637,673-678,688
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Worker.scala
+  s_16e3ca840fbfa0::t_e4fc34fb500933 381-394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "71ee97d9657cb98fc496eb5c79beace61f1103ff",
+  "prompts": {},
+  "sessions": {
+    "s_16e3ca840fbfa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b26-017e-7af3-b690-a19817523433",
+        "model": "GPT-6-Astra-joybuilder"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
