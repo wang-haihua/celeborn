@@ -1,0 +1,39 @@
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/CommitInfo.scala
+  h_51b670f7246921 32,51-54,62,69,77
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/WorkerSuite.scala
+  h_51b670f7246921 296,300,313,317,336,622-629,668-669,680,682-684,710-711,724-725,733,750,753
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Controller.scala
+  h_51b670f7246921 814
+  s_16e3ca840fbfa0::t_b8614ea8ec0af6 66,96,523
+  s_f1a3a26c79a971::t_22200117ded615 542,678,701-704,754,807,815,822-826
+  s_16e3ca840fbfa0::t_d969a71a587d76 539
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c3207eea21008ba6fd3d727f4a6bf7888a03368f",
+  "prompts": {},
+  "humans": {
+    "h_51b670f7246921": {
+      "author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  },
+  "sessions": {
+    "s_16e3ca840fbfa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b26-017e-7af3-b690-a19817523433",
+        "model": "GPT-6-Astra-joybuilder"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    },
+    "s_f1a3a26c79a971": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e664bf19-78bd-4217-97f1-bb07af5c0ef5",
+        "model": "Kimi-K3.1-Pro-highspeed"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
