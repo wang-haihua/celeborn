@@ -1,0 +1,16 @@
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Controller.scala
+  h_51b670f7246921 857-859
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/WorkerSuite.scala
+  h_51b670f7246921 1102-1227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "96c6b0022786ec5ee949b955e5d71aa3ce1ca662",
+  "prompts": {},
+  "humans": {
+    "h_51b670f7246921": {
+      "author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
