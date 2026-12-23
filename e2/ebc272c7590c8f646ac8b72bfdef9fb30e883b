@@ -1,0 +1,44 @@
+client/src/main/scala/org/apache/celeborn/client/CommitManager.scala
+  h_51b670f7246921 69-72
+client/src/main/scala/org/apache/celeborn/client/commit/CommitHandler.scala
+  h_51b670f7246921 55,65-70,255-362,366-377,380-386,388-392,397-407,410-412,417-427,430-447,449-483,485-499,501,552-559,565-567,572-574,576-577,590-592,598-600,602-603,612-614,619-627,644-648
+client/src/test/scala/org/apache/celeborn/client/commit/CommitHandlerSuite.scala
+  h_51b670f7246921 1-392
+client/src/test/scala/org/apache/celeborn/client/commit/MapPartitionCommitHandlerTest.scala
+  h_51b670f7246921 21,23,25,31,36,38-42,389-560
+common/src/main/proto/TransportMessages.proto
+  h_51b670f7246921 630-636
+common/src/main/scala/org/apache/celeborn/common/meta/WorkerPartitionLocationInfo.scala
+  h_51b670f7246921 117-137,187-204
+common/src/main/scala/org/apache/celeborn/common/protocol/message/ControlMessages.scala
+  h_51b670f7246921 515-516,530-534,1058-1060,1074-1087,1562-1565,1578-1585,1596-1598
+common/src/test/scala/org/apache/celeborn/common/meta/WorkerPartitionLocationInfoSuite.scala
+  h_51b670f7246921 67-127
+common/src/test/scala/org/apache/celeborn/common/util/UtilsSuite.scala
+  h_51b670f7246921 37,39-41,510-579
+worker/src/main/java/org/apache/celeborn/service/deploy/worker/WorkingPartition.java
+  h_51b670f7246921 26-28,58-59
+worker/src/main/java/org/apache/celeborn/service/deploy/worker/WriterCommit.java
+  h_51b670f7246921 1-235
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/CommitInfo.scala
+  h_51b670f7246921 28,91-99,116-119
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Controller.scala
+  h_51b670f7246921 512-522,525-533,541-761,785,787-788,797-816,819-825,829-854,856-863,866-869,975-978,980,982-984,986-1003,1041-1055,1062,1064-1081,1090-1110,1112-1115,1124-1125
+worker/src/test/java/org/apache/celeborn/service/deploy/worker/WorkingPartitionSuiteJ.java
+  h_51b670f7246921 21-22,29-33,84-153
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/ControllerCommitSuite.scala
+  h_51b670f7246921 1-581
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/WorkerSuite.scala
+  h_51b670f7246921 717,806,817-820,824-828,830,832-836,896-932
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e2ebc272c7590c8f646ac8b72bfdef9fb30e883b",
+  "prompts": {},
+  "humans": {
+    "h_51b670f7246921": {
+      "author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
