@@ -1,0 +1,96 @@
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/WorkerSuite.scala
+  s_6be1f70358ef6f::t_995ab99ea4d630 798-799
+  s_6be1f70358ef6f::t_ec03b9e9a92702 901-902
+  s_6be1f70358ef6f::t_9bffce99c0c9b4 810
+  s_6be1f70358ef6f::t_a03cd5e809478a 904-907
+  s_6be1f70358ef6f::t_c37aaaa2e5d826 940-1035
+  s_6be1f70358ef6f::t_69726289100b61 802
+  s_6be1f70358ef6f::t_34ea21bfc74aa1 717
+  s_6be1f70358ef6f::t_d40c54271ae4f5 788
+  s_6be1f70358ef6f::t_aee6f4cb09d1ef 728,735-737
+  s_6be1f70358ef6f::t_f969dbb53a089c 824-827
+  s_6be1f70358ef6f::t_fe5aa92fd57567 844-886,888-898,900,903,908-922,924-939
+  s_6be1f70358ef6f::t_14a88d95555668 923
+  s_6be1f70358ef6f::t_25bb41fe09f2b2 843
+  s_6be1f70358ef6f::t_444d1baad8f9fd 829
+  s_6be1f70358ef6f::t_6beab2245119ee 887
+  s_6be1f70358ef6f::t_3de581ec41c786 899
+worker/src/main/java/org/apache/celeborn/service/deploy/worker/WorkingPartition.java
+  s_6be1f70358ef6f::t_d05a5716aa65aa 71
+  s_6be1f70358ef6f::t_44acb632c6133e 63
+  s_6be1f70358ef6f::t_8e4d00b4772e61 80
+  s_6be1f70358ef6f::t_76bcf428978e07 30,33
+  s_6be1f70358ef6f::t_e8f1a647a0ff0e 29,31
+  s_6be1f70358ef6f::t_7637b6565f72c1 76
+  s_6be1f70358ef6f::t_5dd501ab3ec7e5 32,77,81
+  s_6be1f70358ef6f::t_66defcb9906332 64-66,72-75,78-79
+  s_6be1f70358ef6f::t_0c4dba42db3101 67-70
+  s_6be1f70358ef6f::t_a66864ba2c232d 20-21
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Controller.scala
+  s_6be1f70358ef6f::t_08530d4963e0dd 765,767-769
+  s_6be1f70358ef6f::t_0d5ac79262d441 836-838
+  s_6be1f70358ef6f::t_e07184f0361ae6 587
+  s_6be1f70358ef6f::t_a94fe611b04590 21
+  s_6be1f70358ef6f::t_e613f35eeaf161 547
+  s_6be1f70358ef6f::t_eb8bbe595fd827 650
+  s_6be1f70358ef6f::t_9421d39e5ca9fa 649
+  s_6be1f70358ef6f::t_430b545d8563c6 801
+  s_6be1f70358ef6f::t_e6c26016fd5a2b 626
+  s_6be1f70358ef6f::t_27ccf26848a631 631
+  s_6be1f70358ef6f::t_d6deda3258de53 511,515,523-524,529-530
+  s_6be1f70358ef6f::t_b7086b40c41d4b 512-514,531
+  s_6be1f70358ef6f::t_7becc9d1adfdf7 609
+  s_6be1f70358ef6f::t_86a1bae12d312a 516-518,520-522
+  s_6be1f70358ef6f::t_1f6d7bd930cac0 535-538
+  s_6be1f70358ef6f::t_0f33efc3dc0fe0 594-595,597-608,610-612,614-621,623,625,629,635,637,641,646,648
+  s_6be1f70358ef6f::t_9305760458cca4 786-795,797-800,803-805,807-809
+  s_6be1f70358ef6f::t_e883917322aa8d 591-592
+  s_6be1f70358ef6f::t_31db92cdb8dea2 525
+  s_6be1f70358ef6f::t_732b29c00b15c2 636,639-640,644
+  s_6be1f70358ef6f::t_572864ea400356 593
+  s_6be1f70358ef6f::t_906b713db16d21 856
+  s_6be1f70358ef6f::t_4d0e5e583e93d9 632
+  s_6be1f70358ef6f::t_d59b1033c7ec5c 527
+  s_6be1f70358ef6f::t_380f8c4b912886 796
+  s_6be1f70358ef6f::t_38017f19858d92 622
+  s_6be1f70358ef6f::t_fef282a3edd1c9 627
+  s_6be1f70358ef6f::t_19cab85ae9916d 633-634,638
+  s_6be1f70358ef6f::t_2d61f6cb0fa550 651
+  s_6be1f70358ef6f::t_96583043137ee5 653-655
+  s_6be1f70358ef6f::t_dce3f0529431a5 613
+  s_6be1f70358ef6f::t_ba550675b302c4 519,528,532
+  s_6be1f70358ef6f::t_8ae9f9f0579133 571-572,574-575
+  s_6be1f70358ef6f::t_d6c3b1510cdce9 570,577,586,589-590,628,656,660
+  s_6be1f70358ef6f::t_35968c56276ffa 588,596,642
+  s_6be1f70358ef6f::t_4cd1d619a289d2 652
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/CommitInfo.scala
+  s_6be1f70358ef6f::t_6058ec3039174e 52
+  s_6be1f70358ef6f::t_0c5bc4eb70baa1 58
+  s_6be1f70358ef6f::t_2c8ba1d7401930 73,77,82-83
+  s_6be1f70358ef6f::t_1a8f803a1c3979 81
+  s_6be1f70358ef6f::t_80e01b82143683 74
+  s_6be1f70358ef6f::t_319c112e7f24d9 53-57
+  s_6be1f70358ef6f::t_0975f0b831e813 70
+  s_6be1f70358ef6f::t_7e1886a081b31f 31
+  s_6be1f70358ef6f::t_603f7a06a3758f 71
+  s_6be1f70358ef6f::t_3b96782e7432ff 72
+  s_6be1f70358ef6f::t_db8ab2809ca5fb 75-76,79-80
+  s_6be1f70358ef6f::t_abac16523c326f 78
+  s_6be1f70358ef6f::t_3b598a861cc78b 84-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a93ca5553f1b12e016084c7382ffe7653d63c5d6",
+  "prompts": {},
+  "sessions": {
+    "s_6be1f70358ef6f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "20b0bb18-4526-41a2-a212-84f7acad0583",
+        "model": "JD-Kimi-K3.1"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
