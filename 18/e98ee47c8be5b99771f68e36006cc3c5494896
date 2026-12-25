@@ -1,0 +1,58 @@
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Controller.scala
+  s_8f59520debcd02::t_119a6497420fd8 880
+  h_51b670f7246921 545-549,555-558,569-571,639-641,650-656,658,713-714,763,774-776,869-871,879,881,1038-1039,1041-1058,1060-1083,1085,1089-1097,1103-1104,1111
+  h_51b670f7246921 575-577,749-751,805,1059,1086-1088
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/CommitInfo.scala
+  h_51b670f7246921 20,30,40-76,129-137
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/WorkerSuite.scala
+  s_8f59520debcd02::t_b5b2f1acb0dcbe 1359-1360
+  s_6be1f70358ef6f::t_c37aaaa2e5d826 954,1031-1082
+  s_16e3ca840fbfa0::t_e4fc34fb500933 1109-1110
+  s_8f59520debcd02::t_62af7cb0f7aaa3 555,567,574,1114,1118-1291,1294-1326,1328-1358,1365-1386,1388-1448,1450-1508
+  s_16e3ca840fbfa0::t_1114aa6bc6d35b 1091,1103-1108,1115-1117,1449
+  s_8f59520debcd02::t_5ad44b3a2dd109 1363-1364
+  h_51b670f7246921 25,48,1102,1292-1293
+  s_16e3ca840fbfa0::t_27824c9bbd4cfa 1111-1113
+  s_8f59520debcd02::t_4ce81c67dcf7b1 568
+  s_8f59520debcd02::t_2c001fb6668df7 575
+  s_8f59520debcd02::t_da34366dfc417d 1101
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Worker.scala
+  h_51b670f7246921 943-946
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "18e98ee47c8be5b99771f68e36006cc3c5494896",
+  "prompts": {},
+  "humans": {
+    "h_51b670f7246921": {
+      "author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  },
+  "sessions": {
+    "s_16e3ca840fbfa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b26-017e-7af3-b690-a19817523433",
+        "model": "GPT-6-Astra-joybuilder"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    },
+    "s_6be1f70358ef6f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "20b0bb18-4526-41a2-a212-84f7acad0583",
+        "model": "JD-Kimi-K3.1"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    },
+    "s_8f59520debcd02": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ad9cf1bd-1b2f-4fce-928e-d3214343ef2a",
+        "model": "JD-Kimi-K3.1"
+      },
+      "human_author": null
+    }
+  }
+}
