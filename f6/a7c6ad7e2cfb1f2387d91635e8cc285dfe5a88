@@ -1,0 +1,24 @@
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/WorkerSuite.scala
+  s_8f59520debcd02::t_d7385b26b2aafc 1400
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f6a7c6ad7e2cfb1f2387d91635e8cc285dfe5a88",
+  "prompts": {},
+  "humans": {
+    "h_51b670f7246921": {
+      "author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  },
+  "sessions": {
+    "s_8f59520debcd02": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ad9cf1bd-1b2f-4fce-928e-d3214343ef2a",
+        "model": "unknown"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
