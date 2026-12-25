@@ -1,0 +1,18 @@
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/CommitInfo.scala
+  h_51b670f7246921 129-137
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Controller.scala
+  h_51b670f7246921 545-548,554-557,568-570,635-636,645-651,653,870-872
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/WorkerSuite.scala
+  h_51b670f7246921 972-1067,1558-1566
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4eaab2ff100f5bea7a1fe9216ef77ac3424090b8",
+  "prompts": {},
+  "humans": {
+    "h_51b670f7246921": {
+      "author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
