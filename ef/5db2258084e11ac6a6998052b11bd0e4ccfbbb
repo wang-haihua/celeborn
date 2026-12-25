@@ -1,0 +1,32 @@
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Worker.scala
+  h_51b670f7246921 943-946
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/Controller.scala
+  h_51b670f7246921 545-548,554-557,568-570,635-636,645-651,653,708-709,755,766-768,860-862,870-872,1029-1030,1032-1049,1051-1091,1097-1098,1105
+worker/src/test/scala/org/apache/celeborn/service/deploy/worker/WorkerSuite.scala
+  s_8f59520debcd02::t_62af7cb0f7aaa3 1070-1214,1217-1399,1401-1411,1413-1471
+  h_51b670f7246921 25,48,1215-1216
+  s_8f59520debcd02::t_d7385b26b2aafc 1400
+worker/src/main/scala/org/apache/celeborn/service/deploy/worker/CommitInfo.scala
+  h_51b670f7246921 20,30,40-76,129-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ef5db2258084e11ac6a6998052b11bd0e4ccfbbb",
+  "prompts": {},
+  "humans": {
+    "h_51b670f7246921": {
+      "author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  },
+  "sessions": {
+    "s_8f59520debcd02": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ad9cf1bd-1b2f-4fce-928e-d3214343ef2a",
+        "model": "unknown"
+      },
+      "human_author": "wang-haihua <wang-haihua@foxmail.com>"
+    }
+  }
+}
